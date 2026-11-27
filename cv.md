@@ -1,7 +1,7 @@
 <div class="cv-header">
 <div class="cv-header-main">
 <h1>Malikal Rizky</h1>
-<p class="cv-title">Tech Lead Senior Security Software Engineer — SOC / DevSecOps / Security Platform Engineering</p>
+<p class="cv-title">SOC Lead | Security Engineering (Detection &amp; Response, DevSecOps, Cloud Security)</p>
 </div>
 <div class="cv-header-contact">
 <p>+6285161380913</p>
@@ -26,8 +26,9 @@ Tech lead with 6+ years of experience in DevSecOps, platform engineering, cloud 
 <p class="cv-role-meta"><em>Jan 2025 – Present | Full-time | Permanent</em></p>
 </div>
 <ul class="cv-role-bullets">
+<li>Leading a team of 7 security engineers across SOC engineering, detection, and response initiatives for Bank Jago and BFI.</li>
 <li>Led SOC engineering and response automation initiatives across Bank Jago and BFI regulated fintech environments, reducing incident containment time by 60%+ through SOAR-driven enrichment, prioritization, and escalation workflows supporting critical banking operations.</li>
-<li>Architected and led development of centralized SOC detection and response platform on Kubernetes/GKE integrating threat intelligence, SOAR enrichment, EDL management, &quot;AI-assisted threat modeling, threat analysis &amp; pentest orchestration&quot;, and MITRE ATT&amp;CK-aligned playbook pipelines across distributed multi-cloud environments.</li>
+<li>Architected and led development of centralized SOC detection and response platform on Kubernetes/GKE integrating threat intelligence, SOAR enrichment, EDL management, AI-automated threat modeling and end-to-end VAPT orchestration, and MITRE ATT&amp;CK-aligned playbook pipelines across distributed multi-cloud environments.</li>
 <li>Built and operated cloud-native backend orchestration services and self-service security tooling on Kubernetes/GKE, including Wazuh-based detection infrastructure and automated remediation workflows—reducing manual investigations by 50%+ across critical cloud and identity assets.</li>
 <li>Designed IdP-integrated kill-switch and containment orchestration workflows across distributed cloud and SaaS environments—reducing high-risk account containment execution time by 90%+ from approximately 15 minutes to under 1 minute.</li>
 </ul>
@@ -46,22 +47,14 @@ Tech lead with 6+ years of experience in DevSecOps, platform engineering, cloud 
 </div>
 </div>
 <div class="cv-company">
-<h3 class="cv-company-title-inline">Grab<span class="cv-title-sep"> | </span>Security Engineer — DevSecOps</h3>
+<h3 class="cv-company-title-inline">Grab<span class="cv-title-sep"> | </span>Senior Security Engineer</h3>
 <div class="cv-role">
 <div class="cv-role-header">
-<p class="cv-role-meta"><em>Dec 2023 – Jun 2024 | Full-time | Contract</em></p>
+<p class="cv-role-meta"><em>Jun 2023 – Jun 2024 | Full-time | Contract</em></p>
 </div>
 <ul class="cv-role-bullets">
 <li>Built LLM-powered SAST/DAST triage platform on Kubernetes/GKE reducing false positives by 85% across high-volume CI/CD pipelines and enabling scalable AI-assisted AppSec triage workflows for globally distributed engineering teams.</li>
 <li>Improved actionable detection quality across SIEM, EDR, and cloud-native monitoring systems by tuning detection logic for distributed production workloads and reducing operational alert noise for platform teams.</li>
-</ul>
-</div>
-<div class="cv-role">
-<div class="cv-role-header">
-<h4>Security Engineer — Cloud Infrastructure Security</h4>
-<p class="cv-role-meta"><em>Jun 2023 – Dec 2023 | Full-time | Contract</em></p>
-</div>
-<ul class="cv-role-bullets">
 <li>Built centralized in-house cloud observability and security telemetry platform integrating logs, metrics, and threat intelligence pipelines—improving investigation visibility and monitoring coverage across distributed multi-cloud environments.</li>
 <li>Designed enterprise IAM, SSO, and Zero Trust infrastructure access architecture improving identity governance, auditability, and operational scalability across multi-cloud environments.</li>
 </ul>
@@ -110,15 +103,15 @@ Tech lead with 6+ years of experience in DevSecOps, platform engineering, cloud 
 <p class="cv-skill-line"><strong>Observability &amp; Infrastructure:</strong> ELK, Grafana, Prometheus, OpenTelemetry</p>
 <p class="cv-skill-line"><strong>Security Engineering:</strong> SIEM/SOAR, Wazuh, CrowdStrike, Trend Micro XDR, Detection Engineering, Threat Hunting, MITRE ATT&amp;CK</p>
 <p class="cv-skill-line"><strong>Identity &amp; Access Management:</strong> OAuth2/OIDC, SAML, SSO, Auth0, CyberArk PAM, Google Workspace, Workload Identity Federation</p>
-<p class="cv-skill-line"><strong>DevSecOps &amp; Application Security:</strong> CI/CD Security, SAST/DAST, Semgrep, Burp Suite, Container Security, Software Supply Chain Security, Secret Scanning, Threat Modeling</p>
+<p class="cv-skill-line"><strong>DevSecOps &amp; Application Security:</strong> CI/CD Security, SAST/DAST, VAPT, Semgrep, Burp Suite, Container Security, Software Supply Chain Security, Secret Scanning, Threat Modeling</p>
 <p class="cv-skill-line"><strong>Cloud &amp; Infrastructure Security:</strong> Cloudflare WAF, AWS WAF, Google Cloud Armor, Tyk API Gateway, Google SCC, Wiz CSPM, Zero Trust, Kyverno, mTLS</p>
 <p class="cv-skill-line"><strong>Programming &amp; Automation:</strong> Python, Bash, Golang, JavaScript, SQL</p>
-<p class="cv-skill-line"><strong>Governance &amp; Compliance:</strong> ISO 27001, SOC 2, GDPR, Sprinto</p>
+<p class="cv-skill-line"><strong>Governance &amp; Compliance:</strong> ISO 27001, SOC 2, GDPR, OWASP Top 10, NIST CSF, CIS Benchmarks, Sprinto</p>
 <h3 class="cv-subsection cv-subsection--divided">Certifications</h3>
-<p class="cv-compact-list">AWS/GCP Cloud Architect, CISSP, CEH, Palo Alto Networks Cybersecurity</p>
+<p class="cv-compact-list">AWS/GCP Cloud Architect, CISSP, CKA, CEH, Palo Alto Networks Cybersecurity</p>
 <h3 class="cv-subsection cv-subsection--divided">Open source</h3>
 <p class="cv-compact-list">Upstream contribution to a Google Cloud Storage Terraform module for IP-based access control workflows.</p>
 <h3 class="cv-subsection cv-subsection--divided">Education</h3>
-<p class="cv-education-line">Utel University — Computer Engineering · Jan 2023 – May 2025</p>
+<p class="cv-education-line">Utel University — Computer Engineering · Jan 2023 – May 2025 · GPA 10.00/10.00</p>
 <p class="cv-education-line">Gadjah Mada University — Engineering Physics · Aug 2016 – Jul 2020</p>
 </div>
