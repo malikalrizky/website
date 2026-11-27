@@ -57,8 +57,7 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I do",
-  subTitle:
-    "TECH LEAD SENIOR SECURITY SOFTWARE ENGINEER — SOC / DevSecOps / Platform Engineering",
+  subTitle: "SOC LEAD — DETECTION & RESPONSE / DEVSECOPS / CLOUD SECURITY",
   skills: [
     emoji(
       "🛡️ Implement robust security measures for cloud environments (AWS, Azure, GCP)"
@@ -315,6 +314,18 @@ const achievementSection = {
         {
           name: "Certification",
           url: "https://www.coursera.org/account/accomplishments/specialization/Q4LZMCX9S5E8"
+        }
+      ]
+    },
+    {
+      title: "CKA",
+      subtitle: "Certified Kubernetes Administrator from CNCF",
+      image: require("./assets/images/cka-badge.svg"),
+      imageAlt: "Certified Kubernetes Administrator CNCF",
+      footerLink: [
+        {
+          name: "Certification",
+          url: "https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/"
         }
       ]
     },
