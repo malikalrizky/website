@@ -1,6 +1,6 @@
 {
   "name": "Malikal Rizky",
-  "title": "Tech Lead Senior Security Software Engineer — SOC / DevSecOps / Security Platform Engineering",
+  "title": "SOC Lead | Security Engineering (Detection & Response, DevSecOps, Cloud Security)",
   "summary": "Tech lead with 6+ years of experience in DevSecOps, platform engineering, cloud infrastructure, and security automation solutions across AWS, GCP, and Kubernetes environments. Experienced building SOC, IAM, observability, detection, and orchestration platforms for multinational fintech and technology organizations.",
   "contact": {
     "phone": "+6285161380913",
@@ -22,12 +22,13 @@
       "cvOmitCompanyTagline": true,
       "cvInlineRoleHeader": true,
       "cvCompanySuffix": "(Bank Jago & BFI)",
-      "cvMaxBullets": 4,
+      "cvMaxBullets": 5,
       "cvOmitDesc": true,
       "desc": "Led SOC engineering and response automation for Bank Jago and BFI: SOAR workflows, internal detection platform, and incident containment across multi-cloud and identity systems.",
       "bullets": [
+        "Leading a team of 7 security engineers across SOC engineering, detection, and response initiatives for Bank Jago and BFI.",
         "Led SOC engineering and response automation initiatives across Bank Jago and BFI regulated fintech environments, reducing incident containment time by 60%+ through SOAR-driven enrichment, prioritization, and escalation workflows supporting critical banking operations.",
-        "Architected and led development of centralized SOC detection and response platform on Kubernetes/GKE integrating threat intelligence, SOAR enrichment, EDL management, \"AI-assisted threat modeling, threat analysis & pentest orchestration\", and MITRE ATT&CK-aligned playbook pipelines across distributed multi-cloud environments.",
+        "Architected and led development of centralized SOC detection and response platform on Kubernetes/GKE integrating threat intelligence, SOAR enrichment, EDL management, AI-automated threat modeling and end-to-end VAPT orchestration, and MITRE ATT&CK-aligned playbook pipelines across distributed multi-cloud environments.",
         "Built and operated cloud-native backend orchestration services and self-service security tooling on Kubernetes/GKE, including Wazuh-based detection infrastructure and automated remediation workflows—reducing manual investigations by 50%+ across critical cloud and identity assets.",
         "Designed IdP-integrated kill-switch and containment orchestration workflows across distributed cloud and SaaS environments—reducing high-risk account containment execution time by 90%+ from approximately 15 minutes to under 1 minute."
       ]
@@ -52,10 +53,10 @@
       ]
     },
     {
-      "role": "Security Engineer — DevSecOps",
+      "role": "Senior Security Engineer",
       "company": "Grab",
       "group": "grab",
-      "startMonth": "2023-12",
+      "startMonth": "2023-06",
       "endMonth": "2024-06",
       "type": "Full-time",
       "engagement": "Contract",
@@ -65,24 +66,10 @@
       "regionalScope": "Regional collaboration: Southeast Asia platform and product security stakeholders.",
       "cvMaxBullets": 4,
       "cvOmitDesc": true,
-      "desc": "DevSecOps and AppSec automation for Grab and OVO: AI-assisted triage, CI/CD guardrails, and detection engineering.",
+      "desc": "Senior security engineering for Grab and OVO: AI-assisted AppSec triage, detection quality, cloud observability, and IAM architecture.",
       "bullets": [
         "Built LLM-powered SAST/DAST triage platform on Kubernetes/GKE reducing false positives by 85% across high-volume CI/CD pipelines and enabling scalable AI-assisted AppSec triage workflows for globally distributed engineering teams.",
-        "Improved actionable detection quality across SIEM, EDR, and cloud-native monitoring systems by tuning detection logic for distributed production workloads and reducing operational alert noise for platform teams."
-      ]
-    },
-    {
-      "role": "Security Engineer — Cloud Infrastructure Security",
-      "company": "Grab",
-      "group": "grab",
-      "startMonth": "2023-06",
-      "endMonth": "2023-12",
-      "type": "Full-time",
-      "engagement": "Contract",
-      "cvMaxBullets": 3,
-      "cvOmitDesc": true,
-      "desc": "Cloud security architecture for Grab and OVO on AWS and GCP: observability, IAM, and governance at scale.",
-      "bullets": [
+        "Improved actionable detection quality across SIEM, EDR, and cloud-native monitoring systems by tuning detection logic for distributed production workloads and reducing operational alert noise for platform teams.",
         "Built centralized in-house cloud observability and security telemetry platform integrating logs, metrics, and threat intelligence pipelines—improving investigation visibility and monitoring coverage across distributed multi-cloud environments.",
         "Designed enterprise IAM, SSO, and Zero Trust infrastructure access architecture improving identity governance, auditability, and operational scalability across multi-cloud environments."
       ]
@@ -196,6 +183,7 @@
     {
       "school": "Utel University",
       "degree": "Computer Engineering",
+      "gpa": "10.00/10.00",
       "startMonth": "2023-01",
       "endMonth": "2025-05",
       "projects": [
@@ -221,6 +209,10 @@
     {
       "name": "CISSP",
       "issuer": "ISC2"
+    },
+    {
+      "name": "CKA",
+      "issuer": "CNCF"
     },
     {
       "name": "CEH",
@@ -270,6 +262,7 @@
     "Software Supply Chain Security",
     "Secret Scanning",
     "Threat Modeling",
+    "VAPT",
     "Cloudflare WAF",
     "Tyk API Gateway",
     "Google SCC",
@@ -287,6 +280,9 @@
     "GDPR",
     "Sprinto",
     "NIST 800-53",
+    "NIST CSF",
+    "OWASP Top 10",
+    "CIS Benchmarks",
     "Burp Suite",
     "Terragrunt"
   ]

@@ -50,5 +50,13 @@ React-based personal portfolio: experience, skills, education, achievements. Dep
 
 ## Deployment
 
-- Remote may use SSH host alias `github-personal`; deploy with `gh-pages` using `--repo ssh://git@github-personal/malikalrizky/website.git` if needed
+- Remote may use SSH host alias `github-personal`; deploy with `gh-pages` using `--repo ssh://git@github-personal/malikalrizky/website.git` if needed (do not change the git remote)
 - Custom domain: `malikal.dpdns.org` (`public/CNAME`)
+
+## Agent preferences (CV / portfolio)
+
+- Portfolio career/experience UI: keep readable font sizes and clear hierarchy on mobile (especially bullets and role text; avoid fonts that feel too small).
+- CV/resume: ATS-friendly layout (Company → Role → Date → bullets), concise impact-focused bullets, keep early SRE/DevOps roles when applying to SRE positions, keep the PDF at ~2 pages.
+- CV open source: use a dedicated `openSource` section in `career.json` (not duplicated in experience bullets); neutral wording with upstream/GCS/IP-filtering/Terraform anchors; avoid version numbers like `v12.0.0`.
+- CV PDF layout: use `cvOmitCompanyTagline` to hide taglines on the PDF only; use `cvInlineRoleHeader` with optional `cvCompanySuffix` for inline `Company | Role` headers (e.g. DKATALIS with Bank Jago & BFI).
+- When updating the portfolio site and CV together, keep experience presentation consistent (grouping, combined freelance entries, engagement labels).

@@ -36,7 +36,7 @@ const CV_SKILLS = [
   {
     label: "DevSecOps & Application Security",
     items:
-      "CI/CD Security, SAST/DAST, Semgrep, Burp Suite, Container Security, Software Supply Chain Security, Secret Scanning, Threat Modeling"
+      "CI/CD Security, SAST/DAST, VAPT, Semgrep, Burp Suite, Container Security, Software Supply Chain Security, Secret Scanning, Threat Modeling"
   },
   {
     label: "Cloud & Infrastructure Security",
@@ -49,7 +49,8 @@ const CV_SKILLS = [
   },
   {
     label: "Governance & Compliance",
-    items: "ISO 27001, SOC 2, GDPR, Sprinto"
+    items:
+      "ISO 27001, SOC 2, GDPR, OWASP Top 10, NIST CSF, CIS Benchmarks, Sprinto"
   }
 ];
 
@@ -171,7 +172,9 @@ function appendCompactEducation(lines, education) {
     lines.push(
       `<p class="cv-education-line">${escapeHtml(edu.school)} — ${escapeHtml(
         edu.degree
-      )} · ${escapeHtml(eduDates)}</p>`
+      )} · ${escapeHtml(eduDates)}${
+        edu.gpa ? ` · GPA ${escapeHtml(edu.gpa)}` : ""
+      }</p>`
     );
     if (!CV_OMIT_EDUCATION_PROJECTS) {
       for (const project of edu.projects) {
